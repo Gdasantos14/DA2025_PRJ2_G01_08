@@ -1,0 +1,4 @@
+<map id="DynamicProgrammingSolver" name="DynamicProgrammingSolver">
+<area shape="rect" id="node1" title="Solver that uses dynamic programming to solve the 0/1 Knapsack problem." alt="" coords="5,80,215,107"/>
+<area shape="rect" id="node2" href="$classSolverBase.html" title="Abstract base class for all solvers of the 0/1 Knapsack problem." alt="" coords="63,5,157,32"/>
+</map>

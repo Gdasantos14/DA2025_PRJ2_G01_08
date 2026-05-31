@@ -1,0 +1,8 @@
+<map id="SolverBase" name="SolverBase">
+<area shape="rect" id="node1" title="Abstract base class for all solvers of the 0/1 Knapsack problem." alt="" coords="406,5,501,32"/>
+<area shape="rect" id="node2" href="$classBruteForceSolver.html" title="Solver that uses Brute&#45;Force or Backtracking to solve 0/1 Knapsack problem." alt="" coords="5,80,139,107"/>
+<area shape="rect" id="node3" href="$classDynamicProgrammingSolver.html" title="Solver that uses dynamic programming to solve the 0/1 Knapsack problem." alt="" coords="163,80,373,107"/>
+<area shape="rect" id="node4" href="$classGeneticSolver.html" title="Solver that uses a Genetic Algorithm to solve the 0/1 Knapsack problem." alt="" coords="397,80,510,107"/>
+<area shape="rect" id="node5" href="$classGreedySolver.html" title="Greedy approximation solver for the 0/1 Knapsack problem." alt="" coords="534,80,645,107"/>
+<area shape="rect" id="node6" href="$classILPSolver.html" title=" " alt="" coords="669,80,752,107"/>
+</map>
